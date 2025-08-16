@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What force keeps planets in orbit around the sun?",
+        "choices": [
+            "Magnetism",
+            "Gravity",
+            "Friction",
+            "Centrifugal force"
+        ],
+        "correct": 1,
+        "explanation": "Gravity is the force that keeps planets in orbit around the sun, constantly pulling them toward the sun while their forward motion keeps them in a stable orbit.",
+        "id": 1
+    },
+    {
+        "question": "Which organ in the human body produces insulin?",
+        "choices": [
+            "Liver",
+            "Kidney",
+            "Pancreas",
+            "Stomach"
+        ],
+        "correct": 2,
+        "explanation": "The pancreas produces insulin, which helps regulate blood sugar levels in the body.",
+        "id": 2
+    },
+    {
+        "question": "What is the most abundant gas in Earth's atmosphere?",
+        "choices": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Hydrogen"
+        ],
+        "correct": 2,
+        "explanation": "Nitrogen makes up about 78% of Earth's atmosphere, making it the most abundant gas.",
+        "id": 3
+    },
+    {
+        "question": "How many chambers does a human heart have?",
+        "choices": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "correct": 2,
+        "explanation": "The human heart has 4 chambers: two atria (upper chambers) and two ventricles (lower chambers).",
+        "id": 4
+    },
+    {
+        "question": "What is the speed of light in a vacuum?",
+        "choices": [
+            "300,000 km/s",
+            "299,792,458 m/s",
+            "150,000 km/s",
+            "500,000 km/s"
+        ],
+        "correct": 1,
+        "explanation": "The speed of light in a vacuum is exactly 299,792,458 meters per second, often approximated as 300,000 km/s.",
+        "id": 5
+    }
+]

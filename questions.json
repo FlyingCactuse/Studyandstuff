@@ -1,0 +1,132 @@
+[
+    {
+        "question": "What is the recommended way to warm up before a run?",
+        "choices": [
+            "Start sprinting immediately",
+            "Do light jogging or dynamic stretches",
+            "Sit down and rest",
+            "Run backwards for a mile"
+        ],
+        "correct": 1,
+        "chapter": "Running Basics",
+        "explanation": "Warming up with light jogging or dynamic stretches prepares your muscles and joints for the activity, reducing the risk of injury.",
+        "id": 1
+    },
+    {
+        "question": "Which of the following is a common sign you should slow down during a run?",
+        "choices": [
+            "Mild sweating",
+            "Severe shortness of breath",
+            "Feeling relaxed",
+            "Good posture"
+        ],
+        "correct": 1,
+        "chapter": "Running Basics",
+        "explanation": "Severe shortness of breath indicates you are pushing too hard and should slow your pace to avoid overexertion.",
+        "id": 2
+    },
+    {
+        "question": "How should your feet land when running to reduce impact?",
+        "choices": [
+            "Heel first with a hard strike",
+            "Flat on the ground with a light step",
+            "Toe only",
+            "Leap as high as possible"
+        ],
+        "correct": 1,
+        "chapter": "Running Form",
+        "explanation": "Landing lightly with your feet more flat under your body can help reduce impact and prevent injury.",
+        "id": 3
+    },
+    {
+        "question": "What is the best way to stay hydrated during a long run?",
+        "choices": [
+            "Drink water before, during, and after the run",
+            "Only drink water after finishing",
+            "Avoid water completely",
+            "Drink only sugary soda"
+        ],
+        "correct": 0,
+        "chapter": "Running Nutrition",
+        "explanation": "Staying hydrated before, during, and after running keeps your body functioning properly and reduces fatigue.",
+        "id": 4
+    },
+    {
+        "question": "What type of shoes should you wear for running?",
+        "choices": [
+            "High heels",
+            "Dress shoes",
+            "Running shoes with proper support",
+            "Sandals"
+        ],
+        "correct": 2,
+        "chapter": "Running Gear",
+        "explanation": "Running shoes with proper cushioning and support help prevent injuries and improve comfort.",
+        "id": 5
+    },
+    {
+        "question": "Which of the following is a benefit of regular running?",
+        "choices": [
+            "Improved heart health",
+            "Weaker muscles",
+            "Slower metabolism",
+            "Lower energy levels"
+        ],
+        "correct": 0,
+        "chapter": "Running Benefits",
+        "explanation": "Running strengthens the heart, improves circulation, and boosts overall cardiovascular health.",
+        "id": 6
+    },
+    {
+        "question": "What is the safest way to increase your running distance?",
+        "choices": [
+            "Add a lot of extra miles immediately",
+            "Increase weekly mileage gradually",
+            "Run as far as possible every day",
+            "Skip rest days completely"
+        ],
+        "correct": 1,
+        "chapter": "Running Training",
+        "explanation": "Increasing mileage gradually (about 10% per week) helps avoid injuries like shin splints and stress fractures.",
+        "id": 7
+    },
+    {
+        "question": "Which of these is important for running at night?",
+        "choices": [
+            "Wearing bright or reflective clothing",
+            "Wearing all-black clothing",
+            "Closing your eyes while running",
+            "Running in the middle of the road"
+        ],
+        "correct": 0,
+        "chapter": "Running Safety",
+        "explanation": "Bright or reflective clothing makes you more visible to drivers and other people when running in low-light conditions.",
+        "id": 8
+    },
+    {
+        "question": "What should you do if you start feeling pain while running?",
+        "choices": [
+            "Ignore it and keep running",
+            "Stop or slow down and assess the pain",
+            "Run faster to finish sooner",
+            "Switch to hopping on one leg"
+        ],
+        "correct": 1,
+        "chapter": "Injury Prevention",
+        "explanation": "Stopping or slowing down at the first sign of pain helps prevent more serious injuries.",
+        "id": 9
+    },
+    {
+        "question": "Which of these is a good post-run recovery practice?",
+        "choices": [
+            "Light stretching",
+            "Drinking water",
+            "Eating a healthy snack",
+            "All of the above"
+        ],
+        "correct": 3,
+        "chapter": "Post-Run Care",
+        "explanation": "Stretching, rehydrating, and eating a balanced snack all help your body recover after running.",
+        "id": 10
+    }
+]
